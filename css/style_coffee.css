@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+}
+h2 {
+    font-size: 45px;
+    margin-bottom: 5px;
+    text-shadow:
+            -1px -1px 0 #ffffff, 1px -1px 0 #ffffff, -1px 1px 0 #ffffff, 1px 1px 0 #ffffff;
+}
+p {
+    font-size: 25px;
+    margin-bottom: 5px;
+    font-family: Aharoni, 'Times New Roman', Times, serif;
+    text-shadow:
+    -1px -1px 0 #ffffff, 1px -1px 0 #ffffff, -1px 1px 0 #ffffff, 1px 1px 0 #ffffff;
+
+}
+a {
+    font-size: 25px;
+    text-shadow:
+            -1px -1px 0 #ffffff, 1px -1px 0 #ffffff, -1px 1px 0 #ffffff, 1px 1px 0 #ffffff;
+}
+body{
+    background-image: url('../images/backcoffe.jpg');
+    background-size: cover;
+    background-position: bottom;
+    background-repeat: no-repeat;
+}
+.header {
+    text-align: center;
+    font-family: "Comic Sans MS", cursive;
+    color: darkgreen;
+    margin-top: 60px;
+    font-size: 45px;
+
+}
+h2 {
+    font-family: cursive, "Fira Code", sans-serif;
+
+}
+.main {
+    margin-top: 10%;
+    background-color: white;
+    padding-bottom: 20px;
+
+}
+
+.brazil {
+    background-image: url('../images/brazil.png') ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
+.colombia {
+    background-image: url('../images/columbia.jpg') ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+.india {
+    background-image: url('../images/india.jpg') ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+.ethiopia {
+    background-image: url('../images/ethiopia.jpg') ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+.costa_rica {
+    background-image: url('../images/costarica.jpg') ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+.kenya{
+    background-image: url('../images/kenya.jpg') ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}

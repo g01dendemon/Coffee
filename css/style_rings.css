@@ -1,0 +1,37 @@
+.ring{
+    width: 150px;
+    height: 150px;
+    border: 15px solid black;
+    border-radius: 100px;
+}
+.blue{
+    border:15px solid deepskyblue;
+    position: absolute;
+    left:-140%;
+    top:-10%
+
+}
+.red{
+    border:15px solid red;
+    position: absolute;
+    right:-140%;
+    top:-10%
+
+}
+.yellow{
+    border:15px solid yellow;
+    position: absolute;
+    left:-75%;
+    top:50%
+}
+.green{
+    border:15px solid green;
+    position: absolute;
+    right:-75%;
+    top:50%
+}
+.black{
+    position: fixed;
+    top: 10%;
+    right: 50%;
+}
