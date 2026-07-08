@@ -88,3 +88,15 @@ h2 {
     background-position: center;
 
 }
+
+.right{
+    width: 50%;
+    position: fixed;
+    left: 50%;
+
+}
+.left{
+    width: 50%;
+    position: fixed;
+
+}
